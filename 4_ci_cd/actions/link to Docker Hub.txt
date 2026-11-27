@@ -1,0 +1,3 @@
+link to Docker Hub:
+
+https://hub.docker.com/repository/docker/mromanets/hello-gitops/general
