@@ -1,0 +1,33 @@
+
+// ----------- Task 1 ----------------------------------------------------------------------//
+
+Evidence (Argo): 
+
+https://github.com/maryRom01/dev-data-ops-2026/tree/main/4_ci_cd/argo
+
+
+
+//------------ Task 3 ----------------------------------------------------------------------//
+
+GitHub Actions:
+
+https://github.com/maryRom01/github-actions-samples/actions/runs/46076541275
+
+
+Docker Hub:
+
+https://hub.docker.com/repository/docker/mromanets/hello-gitops/general
+
+
+Evidence:
+
+https://github.com/maryRom01/dev-data-ops-2026/tree/main/4_ci_cd/actions
+
+
+Code:
+
+https://github.com/maryRom01/github-actions-samples/blob/main/.github/workflows/blue-green-deploy.yml
+
+https://github.com/maryRom01/github-actions-samples/blob/main/k8s/deployment-blue.yaml
+
+https://github.com/maryRom01/github-actions-samples/blob/main/k8s/deployment-green.yaml
