@@ -1,0 +1,48 @@
+1. Missing upstream input
+
+ETL pipeline failing, because an expected input was missing and produced unexpected NULL values.
+
+Transformation operation expected a specific join key, but an upstream source omits it or sends null. 
+
+How to resolve:
+
+1. add not_null tests on staging/mart models
+2. handle missing values in SQL (left join filtering)
+3. add unit tests with mocked edge-case scenarios (nulls, empty sets)
+
+
+2. Upstream schema changes (rename a column)
+
+Build failing with column errors
+
+How to resolve:
+
+1. enforce schema contracts
+2. validate source schemas on staging (before running transformations)
+
+
+3. Test data issues 
+
+Tests pass locally with partial fixture data. Fail in staging/production because there are edge cases or late-arriving records
+
+How to resolve:
+1. combine unit tests (fast logic checks) with representative datasets that are similar to real data and edge cases
+
+
+4. Slow pipelines 
+
+On every commit the whole test suite running, PRs are slow
+
+How to resolve:
+1. for PRs - unit tests, SQL compilation, linting
+2. warehouse tests only for modified models and downstream dependents
+
+
+5. Duplicated records
+
+When retry happens, the same records get loaded a second time. 
+
+How to resolve:
+
+1. Transformations and loads must be idempotent
+2. test re-runs in staging (running the same seed twice), assert unique on primary keys, and check expected row counts after re-run
