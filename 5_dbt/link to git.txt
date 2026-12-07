@@ -1,0 +1,7 @@
+https://github.com/maryRom01/dev-data-ops-2026/tree/main/5_dbt
+
+Evidence for dbt cloud and local
+
+dbt cloud + Databricks
+
+dbt local + PostgreSQL
